@@ -15,7 +15,7 @@ Fastest live repro for both at once: add *Ceramic Pour-Over Dripper* (£22) and 
 
 - [ ] Create the two GitHub issues from `docs/issues/` on this repo (exercise 7 reads them through MCP).
 - [ ] Pre-authenticate the GitHub MCP server on the demo machine.
-- [ ] Do a full dry run and take real screenshots for the slides.
+- [ ] Record the demo videos for the slides: see [demos/README.md](../demos/README.md).
 - [ ] Reset the repo afterwards: `git stash -u` or `git checkout . && git clean -fd`.
 
 ## Suggested demo branch flow

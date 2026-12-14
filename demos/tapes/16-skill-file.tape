@@ -1,9 +1,9 @@
-# Generating CLAUDE.md with /init
-# Generated for the "Claude Code in 30 minutes" deck. Run via demos/record-all.sh,
+# A changelog skill in ten lines
+# Demo for the "Claude Code workshop" (2 hours) deck. Run via demos/record-all.sh,
 # which records inside a throwaway copy of the repo. Sleep values are estimates:
 # if Claude is still working when a clip ends, raise the Sleep after the prompt.
 
-Output demo-out/08-init.mp4
+Output demo-out/16-skill-file.mp4
 Require claude
 Set Shell "bash"
 Set FontSize 24
@@ -22,21 +22,18 @@ Sleep 500ms
 Show
 Sleep 1s
 
-Type "claude"
-Sleep 500ms
+Hide
+Type "mkdir -p .claude/skills/changelog && cp .demo-assets/changelog-SKILL.md .claude/skills/changelog/SKILL.md && clear"
 Enter
-Sleep 5s
-Type "/init"
-Sleep 800ms
+Sleep 1s
+Show
+Type "cat .claude/skills/changelog/SKILL.md"
+Sleep 300ms
 Enter
-Sleep 120s
+Sleep 8s
 Sleep 3s
 
 Hide
-Ctrl+C
-Sleep 500ms
-Ctrl+C
-Sleep 2s
-Type "git add -A && git commit -qm 'Add CLAUDE.md'"
+Type "git add -A && git commit -qm 'Add changelog skill'"
 Enter
 Sleep 2s

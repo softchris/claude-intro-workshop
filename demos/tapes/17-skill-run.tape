@@ -1,9 +1,9 @@
-# No house rules yet: adding gift wrap
-# Generated for the "Claude Code in 30 minutes" deck. Run via demos/record-all.sh,
+# Running the changelog skill
+# Demo for the "Claude Code workshop" (2 hours) deck. Run via demos/record-all.sh,
 # which records inside a throwaway copy of the repo. Sleep values are estimates:
 # if Claude is still working when a clip ends, raise the Sleep after the prompt.
 
-Output demo-out/07-gift-wrap-before.mp4
+Output demo-out/17-skill-run.mp4
 Require claude
 Set Shell "bash"
 Set FontSize 24
@@ -26,10 +26,10 @@ Type "claude"
 Sleep 500ms
 Enter
 Sleep 5s
-Type "Add an optional £3.50 gift wrap to the cart and checkout."
+Type "/changelog"
 Sleep 800ms
 Enter
-Sleep 150s
+Sleep 75s
 Sleep 3s
 
 Hide
@@ -37,6 +37,6 @@ Ctrl+C
 Sleep 500ms
 Ctrl+C
 Sleep 2s
-Type "git reset --hard -q && git clean -fdq"
+Type "git add -A && git commit -qm 'Update changelog'"
 Enter
 Sleep 2s

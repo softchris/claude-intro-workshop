@@ -1,9 +1,12 @@
-# Running the changelog skill
-# Generated for the "Claude Code in 30 minutes" deck. Run via demos/record-all.sh,
+# Reviewing search with three specialists at once
+# Demo for the "Claude Code workshop" (2 hours) deck. Run via demos/record-all.sh,
 # which records inside a throwaway copy of the repo. Sleep values are estimates:
 # if Claude is still working when a clip ends, raise the Sleep after the prompt.
+#
+# A review, not a build: the subagents can't see each other, so parallel review is the
+# safe demo. Any edit is thrown away off camera.
 
-Output demo-out/11-skill-run.mp4
+Output demo-out/19-agents-review.mp4
 Require claude
 Set Shell "bash"
 Set FontSize 24
@@ -26,10 +29,14 @@ Type "claude"
 Sleep 500ms
 Enter
 Sleep 5s
-Type "/changelog"
+Type "Use the frontend, backend and database subagents in parallel to review the product search and category filter. Summarise their findings."
 Sleep 800ms
 Enter
-Sleep 75s
+Sleep 180s
+Type "/context"
+Sleep 800ms
+Enter
+Sleep 8s
 Sleep 3s
 
 Hide
@@ -37,6 +44,6 @@ Ctrl+C
 Sleep 500ms
 Ctrl+C
 Sleep 2s
-Type "git add -A && git commit -qm 'Update changelog'"
+Type "git checkout -q . && git clean -fdq"
 Enter
 Sleep 2s

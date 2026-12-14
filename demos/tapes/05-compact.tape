@@ -1,5 +1,5 @@
 # Compacting, then carrying on
-# Generated for the "Claude Code in 30 minutes" deck. Run via demos/record-all.sh,
+# Demo for the "Claude Code workshop" (2 hours) deck. Run via demos/record-all.sh,
 # which records inside a throwaway copy of the repo. Sleep values are estimates:
 # if Claude is still working when a clip ends, raise the Sleep after the prompt.
 
@@ -26,7 +26,7 @@ Type "claude -c"
 Sleep 500ms
 Enter
 Sleep 5s
-Type "/compact keep the search feature decisions"
+Type "/compact keep the shipping fix decisions"
 Sleep 800ms
 Enter
 Sleep 60s

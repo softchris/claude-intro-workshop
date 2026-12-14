@@ -1,9 +1,9 @@
 # Getting to know the Brew & Co. codebase
-# Generated for the "Claude Code in 30 minutes" deck. Run via demos/record-all.sh,
+# Demo for the "Claude Code workshop" (2 hours) deck. Run via demos/record-all.sh,
 # which records inside a throwaway copy of the repo. Sleep values are estimates:
 # if Claude is still working when a clip ends, raise the Sleep after the prompt.
 
-Output demo-out/01-orient.mp4
+Output demo-out/02-orient.mp4
 Require claude
 Set Shell "bash"
 Set FontSize 24

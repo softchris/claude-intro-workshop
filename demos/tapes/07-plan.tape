@@ -1,9 +1,12 @@
-# Fixing the £50 free-shipping bug
-# Generated for the "Claude Code in 30 minutes" deck. Run via demos/record-all.sh,
+# Planning product search and category filters
+# Demo for the "Claude Code workshop" (2 hours) deck. Run via demos/record-all.sh,
 # which records inside a throwaway copy of the repo. Sleep values are estimates:
 # if Claude is still working when a clip ends, raise the Sleep after the prompt.
+#
+# Plan only: the clip ends on the plan, before approving. Demo 08 edits and
+# reviews it, and demo 09 builds it tests-first.
 
-Output demo-out/02-at-file.mp4
+Output demo-out/07-plan.mp4
 Require claude
 Set Shell "bash"
 Set FontSize 24
@@ -26,7 +29,11 @@ Type "claude"
 Sleep 500ms
 Enter
 Sleep 5s
-Type "A £50.00 cart is charged £4.95 shipping, but shipping should be free from £50. Look at @server/src/pricing.js, fix it and add a test."
+Shift+Tab
+Sleep 1s
+Shift+Tab
+Sleep 1s
+Type "Add product search and a category filter: ?q= and ?category= on /api/products, a search box and category buttons in the shop, and tests. Plan it step by step, tests first."
 Sleep 800ms
 Enter
 Sleep 120s
@@ -36,7 +43,4 @@ Hide
 Ctrl+C
 Sleep 500ms
 Ctrl+C
-Sleep 2s
-Type "git add -A && git commit -qm 'Fix free shipping for orders of exactly £50'"
-Enter
 Sleep 2s

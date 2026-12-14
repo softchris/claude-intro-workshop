@@ -1,9 +1,9 @@
 # Adding house rules, then gift wrap again
-# Generated for the "Claude Code in 30 minutes" deck. Run via demos/record-all.sh,
+# Demo for the "Claude Code workshop" (2 hours) deck. Run via demos/record-all.sh,
 # which records inside a throwaway copy of the repo. Sleep values are estimates:
 # if Claude is still working when a clip ends, raise the Sleep after the prompt.
 
-Output demo-out/09-house-rules.mp4
+Output demo-out/14-house-rules.mp4
 Require claude
 Set Shell "bash"
 Set FontSize 24

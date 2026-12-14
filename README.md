@@ -6,7 +6,7 @@
 
 Brew & Co. is a small online shop that sells coffee gear. Visitors can browse the catalogue, add items to a cart, apply a discount code and place an order.
 
-It exists to be **worked on with Claude Code**. It's the practice repo for the *Claude Code in 30 minutes* workshop, where you use Claude Code to explore it, fix its bugs, plan new features and connect it to GitHub. It's deliberately:
+It exists to be **worked on with Claude Code**. It's the practice repo for the 2-hour *Claude Code workshop* (and its 30-minute version), where you use Claude Code to explore it safely, fix its bugs, plan and test new features, review what it did, and connect it to GitHub. It's deliberately:
 
 - **Small enough to understand in five minutes:** about a dozen source files, no database and no accounts.
 - **Real enough to be worth fixing:** a React front end, a Node.js API, business rules and a test suite.

@@ -1,9 +1,9 @@
-# Fixing a bug straight from a GitHub issue
-# Generated for the "Claude Code in 30 minutes" deck. Run via demos/record-all.sh,
+# Fixing the £50 free-shipping bug
+# Demo for the "Claude Code workshop" (2 hours) deck. Run via demos/record-all.sh,
 # which records inside a throwaway copy of the repo. Sleep values are estimates:
 # if Claude is still working when a clip ends, raise the Sleep after the prompt.
 
-Output demo-out/13-mcp-fix.mp4
+Output demo-out/03-at-file.mp4
 Require claude
 Set Shell "bash"
 Set FontSize 24
@@ -26,16 +26,10 @@ Type "claude"
 Sleep 500ms
 Enter
 Sleep 5s
-Type "/mcp"
+Type "A £50.00 cart is charged £4.95 shipping, but shipping should be free from £50. Look at @server/src/pricing.js, fix it and add a test."
 Sleep 800ms
 Enter
-Sleep 4s
-Escape
-Sleep 1s
-Type "Read the open GitHub issue about discount codes in this repo, fix it, add a test and update the changelog."
-Sleep 800ms
-Enter
-Sleep 180s
+Sleep 120s
 Sleep 3s
 
 Hide
@@ -43,6 +37,6 @@ Ctrl+C
 Sleep 500ms
 Ctrl+C
 Sleep 2s
-Type "git add -A && git commit -qm 'Fix discount codes applying to shipping'"
+Type "git add -A && git commit -qm 'Fix free shipping for orders of exactly £50'"
 Enter
 Sleep 2s

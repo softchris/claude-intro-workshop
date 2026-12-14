@@ -1,9 +1,11 @@
-# Planning product search and category filters
-# Generated for the "Claude Code in 30 minutes" deck. Run via demos/record-all.sh,
+# Tests first, then search
+# Demo for the "Claude Code workshop" (2 hours) deck. Run via demos/record-all.sh,
 # which records inside a throwaway copy of the repo. Sleep values are estimates:
 # if Claude is still working when a clip ends, raise the Sleep after the prompt.
+#
+# Continues the session from demos 07 and 08 with claude -c.
 
-Output demo-out/03-plan.mp4
+Output demo-out/09-tests-first.mp4
 Require claude
 Set Shell "bash"
 Set FontSize 24
@@ -22,27 +24,31 @@ Sleep 500ms
 Show
 Sleep 1s
 
-Type "claude"
+Type "claude -c"
 Sleep 500ms
 Enter
 Sleep 5s
-Shift+Tab
-Sleep 1s
-Shift+Tab
-Sleep 1s
-Type "Add product search and a category filter: ?q= and ?category= on /api/products, a search box and category buttons in the shop, and tests."
+Type "Go with the plan. Write the failing tests for ?q= and ?category= first. Run them. Don't implement yet."
 Sleep 800ms
 Enter
-Sleep 120s
+Sleep 90s
+Type "Now implement until they pass. Then run the full suite."
+Sleep 800ms
 Enter
 Sleep 240s
 Sleep 3s
 
-Hide
 Ctrl+C
 Sleep 500ms
 Ctrl+C
 Sleep 2s
+Type "git --no-pager diff --stat"
+Sleep 300ms
+Enter
+Sleep 5s
+Sleep 3s
+
+Hide
 Type "git add -A && git commit -qm 'Add product search and category filter'"
 Enter
 Sleep 2s
